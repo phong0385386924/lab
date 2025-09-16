@@ -1,0 +1,3 @@
+Khi nhập cùng một cạnh 
+𝑎
+a cho tam giác đều, chương trình Bài 7 và Bài 8 sẽ cho cùng kết quả diện tích.
